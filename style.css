@@ -1,0 +1,87 @@
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Website Body */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f7fa;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 6%;
+    background-color: #101828;
+}
+
+/* Logo */
+.logo {
+    font-size: 27px;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #ff9f1c;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff9f1c;
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    background-color: white;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.search-box input {
+    padding: 10px;
+    border: none;
+    outline: none;
+    width: 190px;
+}
+
+.search-box button {
+    background-color: #ff9f1c;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Account and Cart */
+.nav-actions {
+    display: flex;
+    gap: 18px;
+}
+
+.nav-actions a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}

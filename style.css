@@ -85,3 +85,59 @@ body {
     text-decoration: none;
     font-size: 14px;
 }
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 6%;
+    gap: 40px;
+    background-color: #eaf0f8;
+}
+
+/* Hero Content */
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    color: #101828;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    color: #667085;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Shop Now Button */
+.hero-btn {
+    display: inline-block;
+    background-color: #ff9f1c;
+    color: #101828;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #e88900;
+}
+
+/* Hero Image */
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    border-radius: 12px;
+}

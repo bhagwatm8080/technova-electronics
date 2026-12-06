@@ -401,3 +401,72 @@ body {
         font-size: 13px;
     }
 }
+
+
+/* Footer Section */
+.footer {
+    background-color: #101828;
+    color: white;
+    padding: 50px 6% 20px;
+}
+
+/* Footer Container */
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+/* Footer Headings */
+.footer-box h2 {
+    color: #ff9f1c;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.footer-box h3 {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+/* Footer Text */
+.footer-box p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+/* Footer Links */
+.footer-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-box ul li {
+    margin-bottom: 12px;
+}
+
+.footer-box ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-box ul li a:hover {
+    color: #ff9f1c;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    border-top: 1px solid #344054;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #98a2b3;
+    font-size: 13px;
+}

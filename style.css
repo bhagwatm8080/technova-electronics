@@ -363,3 +363,41 @@ body {
 .cart-btn:hover {
     background-color: #e88900;
 }
+
+/* Responsive Featured Products */
+@media (max-width: 768px) {
+
+    .featured-products {
+        padding: 40px 5%;
+    }
+
+    .featured-products h2 {
+        font-size: 26px;
+    }
+
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .product-card {
+        padding: 15px;
+    }
+
+    .product-card img {
+        height: 130px;
+    }
+
+    .product-card h3 {
+        font-size: 15px;
+    }
+
+    .product-price {
+        font-size: 17px;
+    }
+
+    .cart-btn {
+        padding: 10px 5px;
+        font-size: 13px;
+    }
+}
